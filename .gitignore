@@ -1,0 +1,15 @@
+# Node modules (frontend)
+frontend/tourmanager/node_modules/
+
+# Environment files
+frontend/tourmanager/.env
+backend/tourmanager/.env
+
+# Python virtual environment
+backend/tpm/
+
+# Python cache
+*.pyc
+__pycache__/
+
+
